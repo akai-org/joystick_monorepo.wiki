@@ -11,8 +11,10 @@
 ```
 
 ### Zmiany stanu przycisku
-`- KEY_UP          = 00000000`
-`- KEY_DOWN        = 00000001`
+```
+- KEY_UP          = 00000000
+- KEY_DOWN        = 00000001
+```
 
 ### Kompozycja informacji nt. przycisków (przykład):
 `KEY_INFO = KEY_DOWN | ARROW_UP`
