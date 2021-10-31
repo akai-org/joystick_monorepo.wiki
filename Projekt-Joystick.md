@@ -1,0 +1,1 @@
+Celem projektu jest utworzenie szkieletu, na podstawie którego mogą się opierać gry LAN. Gry opierające się o zasadę jednego, centralnego ekranu i kilku graczy, których telefony zostaną zamienione w joysticki z wybranym interfejsem do gry.
